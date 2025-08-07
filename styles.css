@@ -1,0 +1,95 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'HeyGirl';
+    src: url(fonts/HeyGirl.otf);
+}
+
+@font-face {
+    font-family: 'ChristmasMinimalist';
+    src: url(fonts/ChristmasMinimalist.otf);
+}
+
+
+body {
+    background-color: #f7efda;;
+    background-size: cover;
+    min-height: 100vh;
+    overflow: auto;
+    font-family: 'HeyGirl';
+    font-size: 1.5vh;
+    color: #000000;
+    text-align: center;
+    background-color: #f7efda;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+header {
+    height: 20vh;
+    border: 1px solid black;
+    margin-bottom: 3vh;
+    text-align: center;
+    background-color: #97976a;
+    font-family: 'HeyGirl';
+    margin-top: 10vh;
+    font-size: 6vh;
+}
+
+aside {
+    height: 55vh;
+    width: 20vw;
+    display: inline-block;
+    padding: 1rem;
+    background-color: #ce8b8f(190, 85%, 89%);
+    vertical-align: top;
+    font-family: 'ChristmasMinimalist';
+    font-size: 3vh;
+}
+
+section, article {
+    padding: 10px;
+
+}
+
+.mid {
+    display: inline-block;
+    width: 55vw;
+    vertical-align: top;
+    font-family: 'payat';
+    font-size: 3vh;
+}
+
+footer {
+    height: 10vw;
+    background-color: #97976a;
+    text-align: center;
+    font-size: 3vh;
+    font-family: 'HeyGirl';
+    
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        height: auto;
+        padding: 10px;
+    }
+
+    aside, .mid {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin-bottom: 10px;
+    }
+
+    footer {
+        height: auto;
+        padding: 10px;
+    }
+
+}
+
